@@ -1,0 +1,328 @@
+body {
+	font-family: 'Open Sans', sans-serif;
+	color: #201b2d;
+	font-size: 15px;
+	padding: 0;
+	margin: 0;
+}
+/*Обнуляющий CSS */
+
+div, p, input, button, form, span, a, ul, li {
+	box-sizing: border-box;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	margin: 0;
+	font-family: 'Ubuntu', sans-serif;
+	font-weight: 900;
+}
+
+p {
+	line-height: 1.65em;
+}
+
+/*Контейнер, который используется во всех блоках для выравнивания контента по ширине*/
+.container {
+    width: 1170px;
+    margin: 0 auto;
+	padding: 0 15px;
+}
+
+/*Первый блок*/
+
+.header {
+    /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#7abcff+0,60abf8+44,4096ee+100;Blue+3D+%2314 */
+	background: #7abcff; /* Old browsers */
+	background: -moz-linear-gradient(top,  #7abcff 0%, #60abf8 44%, #4096ee 100%); /* FF3.6-15 */
+	background: -webkit-linear-gradient(top,  #7abcff 0%,#60abf8 44%,#4096ee 100%); /* Chrome10-25,Safari5.1-6 */
+	background: linear-gradient(to bottom,  #7abcff 0%,#60abf8 44%,#4096ee 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7abcff', endColorstr='#4096ee',GradientType=0 ); /* IE6-9 */
+	color: #fff;
+    padding-top: 60px;
+	padding-bottom: 140px;
+	color: #fff;
+}
+
+/*Оболочка для контента первого блока*/
+.wrapper {
+    display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+/*Левая часть контента*/
+.offer {
+    width: 700px;
+}
+.title {
+	font-size: 30px;
+	font-weight: bold;
+	line-height: 40px;
+	margin-bottom: 10px;
+}
+
+.title__span {
+	font-size: 48px;
+	letter-spacing: 2px;
+	font-family: 'Ubuntu', sans-serif;
+	font-weight: bold;
+}
+
+.offer__text {
+    font-size: 14px;
+	width: 350px;
+	margin-top: 20px;
+	margin-bottom: 40px;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.text {
+	padding: 30px 30px;
+	background-color: coral;
+}
+
+/*Правая часть контента - картинка*/
+.desktop {
+	margin-top: 20px;
+	width: 480px;
+}
+
+/*Кнопка в пером блоке*/
+.btn {
+	width: 220px;
+	height: 55px;
+	color: black;
+	font-size: 16px;
+	font-weight: bold;
+	display: block;
+	text-decoration: none;
+	background-color: #ffd429;
+	padding: 15px 0px;
+	text-align: center;
+	transition: all 0.5s ease;
+	font-family: 'Open Sans', sans-serif;
+}
+
+.btn:hover{
+    background-color: #edc730;
+    cursor: pointer;
+}
+
+.info {
+	background: #ffffff;
+    padding-top: 60px;
+}
+
+.i_title{
+    padding-top: 20px;
+	padding-bottom: 40px;
+	text-align: center;
+	font-size: 30px;
+	font-weight: bold;
+	line-height: 40px;
+	font-family: sans-serif;
+}
+
+.i_A{
+	display: flex;
+	justify-content: space-between;
+	gap: 0;     
+}
+
+.i_a1{
+	flex: 1;
+	max-width: 300px;
+	min-width: 0;
+	text-align: center;
+	padding: 20px;
+	padding-bottom: 90px;
+}
+
+.i_img{
+	display: block;
+	margin: 0 auto;
+	max-width: 100%;
+	height: auto;
+	padding-bottom: 30px;
+}
+
+.i_h{
+	margin: 10px 0 5px 0;
+	font-size: 18px;
+	font-weight: bold;
+}
+
+.i_p{
+	padding-top: 10px;
+	margin: 0;
+	font-size: 12px;
+	color:dimgray;
+}
+
+.form {
+	background: #eef1f3;
+    padding-top: 60px;
+}
+
+.f_block {
+	padding: 10px 20px;
+	max-width: 400px;
+	margin: 0 auto;
+	padding-bottom: 70px;
+}
+
+.f_group {
+    margin-bottom: 15px;
+}
+
+.f_1 {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #cccccc;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.f_button {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: #ffcc00;
+    border: 2px solid #cccccc;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #333333;
+    cursor: pointer;
+}
+
+.footer {
+    background: #7abcff; /* Old browsers */
+    background: -moz-linear-gradient(top,  #00478f 0%, #0964be 20%, #2a7bcc 50%, #126bc4 51%, #64aef8 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(top,  #00478f 0%, #0964be 20%, #2a7bcc 50%, #126bc4 51%, #64aef8 100%); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to bottom, #00478f 0%, #0964be 20%, #2a7bcc 50%, #126bc4 51%, #64aef8 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7abcff', endColorstr='#4096ee',GradientType=0 ); /* IE6-9 */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    min-height: 150px;
+    width: 100%;
+    
+    margin-top: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.f-t {
+    text-align: center;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+@media (max-width: 992px) {
+    .container {
+        width: 90%;
+    }
+
+    .wrapper {
+		flex-direction: column;
+        text-align: center;
+    }
+
+    .offer {
+        width: 100%;
+    }
+
+    .offer__text {
+        width: 100%;
+    }
+
+    .desktop {
+        width: 100%;
+        max-width: 400px;
+        margin-top: 30px;
+    }
+
+    .title {
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .title__span {
+        font-size: 40px;
+    }
+
+    .i_A {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .i_a1 {
+        max-width: 45%;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .header {
+        padding-top: 40px;
+        padding-bottom: 80px;
+    }
+
+    .title {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .title__span {
+        font-size: 32px;
+    }
+
+    .offer__text {
+        font-size: 14px;
+    }
+
+    .wrapper {
+        flex-direction: column;
+    }
+
+    .desktop {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .i_A {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .i_a1 {
+        max-width: 100%;
+        padding-bottom: 40px;
+    }
+
+    .btn {
+        width: 100%;
+        height: 60px;
+        font-size: 18px;
+    }
+
+    .f_block {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .f_1, .f_button {
+        font-size: 18px;
+        padding: 14px;
+    }
+}
+

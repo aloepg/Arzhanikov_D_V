@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="css/main.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="header" class="header">
+        <div class="container">
+            <img src="img/logo.png" alt="logo" class="logo" />
+            <div class="wrapper">
+                <div class="offer">
+                    <h1 class="title animate__animated animate__bounc" id="title">С помощью нас </br>
+                        вы сможете создать то, о чем</h1>
+                    <span class="title__span">желаете!</span>
+                    <p class="offer__text">Наши возможности + опыт позволят Вам
+                        достичь огрмного успеха. Мы верим в вас! И знаем это на
+                        все 100%. Вас не остановить!</p>
+                    <a href="#" class="btn">Узнать больше...</a>
+                </div>
+                <img src="img/header-img.png" alt="picture" class="desktop" />
+            </div>
+        </div>
+    </header>
+
+    <section class="info" id="info">
+        <div class="container">
+            <div class="i_title">
+                Что Вам необходимо?
+            </div>
+            <div class="i_A">
+                <div class="i_a1">
+                    <img src="img/f3.png" class="i_img">
+                    <h class="i_h">Первый блок</h>
+                    <p class="i_p">Lorem ipsum dolor sit amet, consectetuer adipiscing elit</p>
+                </div>
+                <div class="i_a1">
+                    <img src="img/f4.png" class="i_img">
+                    <h class="i_h">Второй блок</h>
+                    <p class="i_p">Lorem ipsum dolor sit amet, consectetuer adipiscing elit?</p>
+                </div>
+                <div class="i_a1">
+                    <img src="img/f5.png" class="i_img">
+                    <h class="i_h">Третий блок</h>
+                    <p class="i_p">Lorem ipsum dolor sit amet, consectetuer adipiscing elit!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="form" id="order">
+        <div class="container">
+            <div class="i_title">
+                Форма заказа услуги
+            </div>
+            <form id="orderForm" class="f_block">
+                <div class="f_group">
+                    <input type="text" id="username" placeholder="Имя" class="f_1">
+                </div>
+
+                <div class="f_group">
+                    <input type="email" id="useremail" placeholder="Email" class="f_1">
+                </div>
+
+                <div class="f_group">
+                    <input type="number" id="quantity" placeholder="Количество" class="f_1">
+                </div>
+
+                <div class="f_group">
+                    <input type="password" id="password" placeholder="Пароль" class="f_1">
+                </div>
+
+                <div class="f_group">
+                    <button type="submit" class="f_button">Заказать</button>
+                </div>
+
+                <div id="result"></div>
+            </form>
+        </div>
+    </section>
+
+    <section class="form" id="form">
+        <div class="container">
+            <div>
+                <div class="i_title">
+                    Форма заказа обратного звонка
+                </div>
+                <form class="f_block">
+                    <div class="f_group">
+                        <input type="text" id="name" class="f_1" placeholder="Имя" required>
+                    </div>
+
+                    <div class="f_group">
+                        <input type="email" id="mail" class="f_1" placeholder="Введите свой E-mail" required>
+                    </div>
+
+                    <div class="f_group">
+                        <input type="tel" id="tel" class="f_1" placeholder="+79991234567" required pattern="[0-9+\-\s]{10,}">
+                    </div>
+
+                    <div class="f_group">
+                        <input type="text" id="comm" class="f_1" placeholder="Какая тема вас интересует?" required minlength="3">
+                    </div>
+
+                    <div class="f_group">
+                        <button type="submit" class="f_button">Отправить вопрос!</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="f-t">
+            <p>© Всё на этом сайте защищено</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
